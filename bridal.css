@@ -1,0 +1,406 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f5f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #1a120b;
+  color: #d4af37;
+  position: relative;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+}
+
+.navbar-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  border-color: 2px solid #d4af37;
+  flex: 1;
+  text-align: center;
+}
+
+/* ===== HAMBURGER MENU ===== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #d4af37;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* ===== NAV ICONS ===== */
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-icons i {
+  cursor: pointer;
+  color: #d4af37;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.nav-icons i:hover {
+  transform: scale(1.2);
+}
+
+.nav-icons a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+/* ===== BANNER IMAGE ===== */
+.banner-img {
+  display: block;       
+  margin: 30px auto;     
+  width: 90%;
+  max-width: 1000px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;     
+  border-radius: 15px;
+}
+
+/* ===== BRIDE SECTION ===== */
+.bride-section {
+  width: 85%;
+  max-width: 1200px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 0 15px;
+}
+
+.bride-card {
+  background: #fff;
+  border-radius: 15px;
+  text-align: center;
+  padding: 10px;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bride-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(212, 175, 55, 0.3);
+}
+
+.bride-card img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.bride-card h3 {
+  margin-top: 15px;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: #1a120b;
+}
+
+.buy-btn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: none;
+  background: #d4af37;
+  color: #1a120b;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.buy-btn:hover {
+  background: #c49a27;
+  transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #1a120b; 
+  color: #f5e6c8;
+  padding: 40px 20px;
+  margin-top: 60px; 
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-left h3 {
+  color: #d4af37;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.footer-left p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.footer-middle {
+  text-align: center;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visit-box {
+  border: 3px solid #d4af37;
+  padding: 20px 40px;
+  border-radius: 30px;
+  font-family: 'Playfair Display', serif;
+  color: #d4af37;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.visit-box:hover {
+  background: #d4af37;
+  color: #1a120b;
+}
+
+.footer-right p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #d4af37;
+}
+
+.footer-bottom i {
+  font-size: 24px;
+  color: #d4af37;
+  margin: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-bottom i:hover {
+  transform: scale(1.2);
+}
+
+/* ===== TABLET RESPONSIVE (768px and below) ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 10px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  .navbar-title {
+    font-size: 18px;
+  }
+
+  .hamburger {
+    display: flex;
+    order: 3;
+  }
+
+  .nav-icons {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #1a120b;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    border-bottom: 2px solid #d4af37;
+  }
+
+  .nav-icons.active {
+    max-height: 200px;
+  }
+
+  .banner-img {
+    margin: 20px auto;
+    width: 95%;
+    height: auto;
+  }
+
+  .bride-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 95%;
+  }
+
+  .bride-card img {
+    height: 330px;
+  }
+
+  .bride-card h3 {
+    font-size: 16px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-left, .footer-right {
+    width: 100%;
+  }
+
+  .visit-box {
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+}
+
+/* ===== MOBILE RESPONSIVE (480px and below) ===== */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 10px 12px;
+    gap: 5px;
+  }
+
+  .logo {
+    height: 45px;
+  }
+
+  .navbar-title {
+    font-size: 16px;
+  }
+
+  .hamburger span {
+    width: 22px;
+    height: 2.5px;
+  }
+
+  .banner-img {
+    margin: 10px auto;
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .bride-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .bride-card {
+    padding: 12px;
+  }
+
+  .bride-card img {
+    height: 330px;
+  }
+
+  .bride-card h3 {
+    font-size: 15px;
+    margin-top: 10px;
+  }
+
+  .buy-btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-left h3, .footer-right p {
+    font-size: 16px;
+  }
+
+  .footer-left p {
+    font-size: 13px;
+  }
+
+  .visit-box {
+    padding: 12px 20px;
+    font-size: 14px;
+    border: 2px solid #d4af37;
+  }
+
+  .footer-bottom i {
+    font-size: 20px;
+    margin: 0 10px;
+  }
+}
+
+/* ===== EXTRA SMALL DEVICES (320px and below) ===== */
+@media (max-width: 320px) {
+  .navbar-title {
+    font-size: 14px;
+  }
+
+  .bride-card h3 {
+    font-size: 13px;
+  }
+
+  .visit-box {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+}

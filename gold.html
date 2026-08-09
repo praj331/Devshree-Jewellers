@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devshree Jewellers - Gold</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="gold.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <a class="navbar-brand" href="#">
+    <img src="Gemini_Generated_Image_64yh6l64yh6l64yh.png" class="logo" alt="Logo">
+  </a>
+  
+  <h2 class="navbar-title">Devshree Gold</h2>
+
+  <!-- Hamburger Menu -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation Icons -->
+  <div class="nav-icons" id="navIcons">
+    <a href="index.html" class="nav-link"><i class="fa fa-home"></i></a>
+    <i class="fa fa-heart nav-icon"></i>
+    <i class="fa fa-shopping-bag nav-icon"></i>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <img src="goldneck.jpg" alt="Gold Necklace">
+    <h4>Gold Necklace</h4>
+    <p class="weight">Weight: 15g</p>
+    <p class="price">₹ 75,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <img src="gold earring.jpg" alt="Gold Earrings">
+    <h4>Gold Earrings</h4>
+    <p class="weight">Weight: 5g</p>
+    <p class="price">₹ 18,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <img src="goldbangles.jpg" alt="Gold Bangles">
+    <h4>Gold Bangles</h4>
+    <p class="weight">Weight: 20g</p>
+    <p class="price">₹ 95,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card">
+    <img src="goldnath.webp" alt="Golden Nose-pin">
+    <h4>Golden Nose-pin</h4>
+    <p class="weight">Weight: 18g</p>
+    <p class="price">₹ 1,20,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="card">
+    <img src="goldflowerear.jpg" alt="Flower Earrings">
+    <h4>Flower Earrings</h4>
+    <p class="weight">Weight: 4g</p>
+    <p class="price">₹ 15,500</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 6 -->
+  <div class="card">
+    <img src="rin.webp" alt="Gold Ring">
+    <h4>Gold Ring</h4>
+    <p class="weight">Weight: 6g</p>
+    <p class="price">₹ 22,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 7 -->
+  <div class="card">
+    <img src="golden jwellary set.webp" alt="Jewellery Set">
+    <h4>Jewellery Set</h4>
+    <p class="weight">Weight: 25g</p>
+    <p class="price">₹ 1,50,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 8 -->
+  <div class="card">
+    <img src="goldchain.jpg" alt="Gold Chain">
+    <h4>Gold Chain</h4>
+    <p class="weight">Weight: 10g</p>
+    <p class="price">₹ 45,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+  <!-- CARD 9 -->
+  <div class="card">
+    <img src="goldbanglesset.jpg" alt="Bangles Set">
+    <h4>Bangles Set</h4>
+    <p class="weight">Weight: 30g</p>
+    <p class="price">₹ 1,80,000</p>
+    <button class="buy-btn">Buy</button>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- Left -->
+    <div class="footer-left">
+      <h3>Devshree Jewellers</h3>
+      <p>Laxminagar, Pune</p>
+      <p>Contact: 1234567891</p>
+      <p>Email: devshree@gmail.com</p>
+    </div>
+
+    <!-- Middle -->
+    <div class="footer-middle">
+      <div class="visit-box">Must Visit</div>
+    </div>
+
+    <!-- Right -->
+    <div class="footer-right">
+      <p><strong>Kolhapur Branch:</strong><br>Mira Road, Kolhapur</p>
+      <p><strong>Satara Branch:</strong><br>Vilasnagar, Satara</p>
+      <p><strong>Nashik Branch:</strong><br>Shahu Chowk, Nashik</p>
+    </div>
+
+  </div>
+
+  <!-- Social Icons -->
+  <div class="footer-bottom">
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-facebook"></i>
+  </div>
+
+</footer>
+
+<!-- JavaScript for Hamburger Menu -->
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navIcons = document.getElementById('navIcons');
+
+  hamburger.addEventListener('click', function() {
+    navIcons.classList.toggle('active');
+    hamburger.classList.toggle('active');
+  });
+
+  // Close menu when a link is clicked
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', function() {
+      navIcons.classList.remove('active');
+      hamburger.classList.remove('active');
+    });
+  });
+</script>
+
+</body>
+</html>
