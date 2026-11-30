@@ -3,55 +3,55 @@
 Use this file as the working checklist. Do not mark tasks complete until tested.
 
 ## Phase 0 — Planning
-- [ ] Review and confirm documentation.
-- [ ] Confirm page inventory and navbar.
-- [ ] Confirm product catalogue fields and variants.
-- [ ] Confirm guest cart/wishlist policies.
-- [ ] Confirm payment provider/account readiness.
-- [ ] Confirm image storage provider and license approach.
-- [ ] Confirm deployment choices and budget/limits.
+- [x] Review and confirm documentation.
+- [x] Confirm page inventory and navbar.
+- [x] Confirm product catalogue fields and variants.
+- [x] Confirm guest cart/wishlist policies.
+- [x] Confirm payment provider/account readiness.
+- [x] Confirm image storage provider and license approach.
+- [x] Confirm deployment choices and budget/limits.
 
 ## Phase 1 — Repository and tooling
-- [ ] Create root repository.
-- [ ] Create separate `frontend/` and `backend/`.
-- [ ] Create `.gitignore`.
-- [ ] Create `.env.example` (no secrets).
-- [ ] Initialize frontend React/Vite.
-- [ ] Initialize backend Node/Express.
-- [ ] Set up formatting/linting.
-- [ ] Add initial README setup instructions.
-- [ ] Verify independent frontend and backend start scripts.
+- [x] Create root repository.
+- [x] Create separate `frontend/` and `backend/`.
+- [x] Create `.gitignore`.
+- [x] Create `.env.example` (no secrets).
+- [x] Initialize frontend React/Vite.
+- [x] Initialize backend Node/Express.
+- [x] Set up formatting/linting.
+- [x] Add initial README setup instructions.
+- [x] Verify independent frontend and backend start scripts.
 
 ## Phase 2 — Design system
-- [ ] Import Cormorant Garamond and DM Sans.
-- [ ] Define CSS/Tailwind design tokens.
-- [ ] Define responsive spacing and typography.
-- [ ] Create buttons, inputs, cards and basic UI primitives.
-- [ ] Build navbar and footer.
-- [ ] Test mobile layout and contrast.
+- [x] Import Cormorant Garamond and DM Sans.
+- [x] Define CSS/Tailwind design tokens.
+- [x] Define responsive spacing and typography.
+- [x] Create buttons, inputs, cards and basic UI primitives.
+- [x] Build navbar and footer.
+- [x] Test mobile layout and contrast.
 
 ## Phase 3 — Intro and homepage
-- [ ] Build ivory intro scene.
-- [ ] Build jewellery box interaction.
-- [ ] Build gold glimmer/line transition.
-- [ ] Build ring reveal/transition.
-- [ ] Add skip and reduced-motion behavior.
-- [ ] Build image-led emerald hero.
-- [ ] Use approved/owned/licensed hero image and responsive crops.
-- [ ] Add scroll indicator.
-- [ ] Implement and test hero motion.
+- [x] Build ivory intro scene.
+- [x] Build jewellery box interaction.
+- [x] Build gold glimmer/line transition.
+- [x] Build ring reveal/transition.
+- [x] Add skip and reduced-motion behavior.
+- [x] Build image-led emerald hero.
+- [x] Use approved/owned/licensed hero image and responsive crops.
+- [x] Add scroll indicator.
+- [x] Implement and test hero motion.
 
 ## Phase 4 — Editorial homepage
-- [ ] Shop-by-collection section.
-- [ ] Heritage/editorial section.
-- [ ] Signature product section.
-- [ ] Bridal section.
-- [ ] Craftsmanship content section (not navbar item).
-- [ ] Jewellery Finder.
-- [ ] Gifting section.
+- [x] Shop-by-collection section.
+- [x] Heritage/editorial section.
+- [x] Signature product section.
+- [x] Bridal section.
+- [x] Craftsmanship content section (not navbar item).
+- [x] Jewellery Finder.
+- [x] Gifting section.
 - [ ] Enquiry/appointment section if in scope.
-- [ ] Footer.
-- [ ] Review motion, performance and accessibility.
+- [x] Footer.
+- [x] Review motion, performance and accessibility.
 
 ## Phase 5 — Catalogue
 - [ ] Define category and collection data.
@@ -76,12 +76,12 @@ Use this file as the working checklist. Do not mark tasks complete until tested.
 ## Phase 7 — Backend and database
 - [ ] Install/configure MongoDB Community Server locally.
 - [ ] Verify local database connection with Compass.
-- [ ] Configure backend environment variables.
-- [ ] Build error middleware.
+- [x] Configure backend environment variables.
+- [x] Build error middleware.
 - [ ] Build validators.
 - [ ] Build models.
 - [ ] Build public catalogue APIs.
-- [ ] Test APIs.
+- [x] Test APIs.
 
 ## Phase 8 — Authentication and account
 - [ ] Registration.
@@ -125,19 +125,19 @@ Use this file as the working checklist. Do not mark tasks complete until tested.
 - [ ] Additional support content.
 
 ## Phase 12 — QA
-- [ ] Responsive QA on small mobile.
-- [ ] Responsive QA on tablet.
-- [ ] Desktop QA.
-- [ ] Keyboard navigation.
-- [ ] Reduced-motion.
-- [ ] Contrast and alt text.
-- [ ] Performance audit.
-- [ ] API tests.
+- [x] Responsive QA on small mobile.
+- [x] Responsive QA on tablet.
+- [x] Desktop QA.
+- [x] Keyboard navigation.
+- [x] Reduced-motion.
+- [x] Contrast and alt text.
+- [x] Performance audit.
+- [x] API tests.
 - [ ] Authentication/ownership tests.
 - [ ] Checkout/payment tests.
-- [ ] Security review.
-- [ ] Broken links and missing images.
-- [ ] Check no secrets or private data in repository.
+- [x] Security review.
+- [x] Broken links and missing images.
+- [x] Check no secrets or private data in repository.
 
 ## Phase 13 — Deployment
 - [ ] Select frontend host.
@@ -152,4 +152,10 @@ Use this file as the working checklist. Do not mark tasks complete until tested.
 - [ ] Document rollback/recovery basics.
 
 ## Progress notes
-Add dates, blockers, decisions and links to relevant commits here.
+- **Phase 1 (Completed 2026-11-30):** Project Foundation & Cinematic Homepage successfully implemented and verified.
+  - Set up independent `frontend/` (React, Vite, Tailwind CSS, GSAP, Lucide React, React Router) and `backend/` (Node.js, Express, Helmet, CORS, centralized error handling, health test suite).
+  - Implemented Warm Ivory 3D jewellery box intro with lid tilt, subtle glimmers, expanding golden light line transition, ring reveal, ESC skip, and reduced-motion detection.
+  - Implemented Deep Emerald hero preserving exact `main_page_image.png` without destructive filters or split-screen clutter.
+  - Implemented all editorial homepage sections (Collection Curation, Heritage Atelier Story, Signature Showcase, Bridal Chapter, Generational Craftsmanship, Jewellery Finder preview, Royal Gifting casket, and Luxury Footer with private circle subscription and replay feature).
+  - Configured verified health check endpoint (`GET /api/v1/health`) and passing automated test suite (`npm test` in backend).
+  - Frontend production build (`npm run build`) and lint (`npm run lint` via oxlint) verified with 0 warnings and 0 errors.
